@@ -1,0 +1,38 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+.box {
+  background-color: black;
+  height: 100vh;
+  color: white;
+}
+
+h1 {
+  font-size: 100px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-decoration: underline;
+}
+
+.navbar {
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(51, 51, 219);
+}
+
+.navbar div {
+  display: flex;
+  gap: 40px;
+}
+.navbar div a{
+  color:white;
+  font-size: 20px;
+}
+.navbar h1 {}
