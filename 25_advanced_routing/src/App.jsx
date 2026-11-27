@@ -9,10 +9,14 @@ import NotFound from './pages/NotFound'
 import Man from './pages/Man'
 import Women from './pages/Women'
 import Kids from './pages/Kids'
+import Courses from './pages/Courses.jsx'
+import CoursesDetail from './pages/CoursesDetail.jsx'
+import Nav2 from './components/Nav2.jsx'
 const App = () => {
   return (
     <div className='box'>
       <Navbar />
+      <Nav2/>
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/about' element={<About />} />
@@ -25,6 +29,8 @@ const App = () => {
         {/* <Route path='/product/man' element={<Man />} />
         <Route path='/product/women' element={<Women />} /> */}
         <Route path='*' element={<NotFound />} />
+        <Route path='/courses' element={<Courses />} />
+        <Route path='/courses/:course_name' element={<CoursesDetail />} />
       </Routes>
     </div>
   )
