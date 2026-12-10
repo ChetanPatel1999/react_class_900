@@ -9,37 +9,37 @@ const category = [
     {
         id: 1,
         name: "All",
-        icon: <TiThSmallOutline  />
+        icon: <TiThSmallOutline  className="text-green-600 text-4xl"   />
     },
     {
         id: 2,
         name: "breakfast",
-        icon: <MdOutlineFreeBreakfast />
+        icon: <MdOutlineFreeBreakfast className="text-green-600 text-4xl" />
     },
     {
         id: 3,
         name: "soups",
-        icon: <TbSoup />
+        icon: <TbSoup className="text-green-600 text-4xl" />
     },
     {
         id: 4,
         name: "pasta",
-        icon: <LuSoup />
+        icon: <LuSoup className="text-green-600 text-4xl" />
     },
     {
         id: 5,
         name: "main_course",
-        icon: <MdOutlineFoodBank />
+        icon: <MdOutlineFoodBank className="text-green-600 text-4xl" />
     },
     {
         id: 6,
         name: "pizza",
-        icon: <GiFullPizza />
+        icon: <GiFullPizza className="text-green-600 text-4xl" />
     },
     {
         id: 7,
         name: "burger",
-        icon: <GiHamburger />
+        icon: <GiHamburger className="text-green-600 text-4xl" />
     }
 ]
 export default category; 
