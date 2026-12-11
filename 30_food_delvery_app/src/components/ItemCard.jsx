@@ -3,7 +3,7 @@ import { LuLeafyGreen } from "react-icons/lu";
 import { GiChicken } from "react-icons/gi";
 const ItemCard = ({ name, image, type, price }) => {
     return (
-        <div className='w-65 h-70 mt-5 p-2 bg-white cursor-pointer rounded-md shadow-md'>
+        <div className='w-65 h-70 mt-5 p-2 bg-white border-2 border-transparent transition-all duration-300 hover:border-green-500 cursor-pointer rounded-md shadow-md'>
             <div className='w-full rounded-md h-40'>
                 <img className='w-full h-full rounded-md object-cover' src={image} />
             </div>
