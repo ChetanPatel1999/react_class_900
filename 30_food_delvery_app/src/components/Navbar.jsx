@@ -1,9 +1,10 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import { MdFastfood } from "react-icons/md";
 import { FiShoppingBag } from "react-icons/fi";
 import { IoSearch } from "react-icons/io5";
-const Navbar = ({ title, setTitle, searchFood }) => {
-
+import { foodDataContextObject } from '../context/FoodDataContext';
+const Navbar = () => {
+    const { title, setTitle } = useContext(foodDataContextObject);
     return (
         <div className='w-full h-20 flex justify-between items-center px-8'>
             <div className='bg-white w-15 h-15 rounded-md flex shadow-md justify-center items-center'>
@@ -13,7 +14,6 @@ const Navbar = ({ title, setTitle, searchFood }) => {
                 <IoSearch className='text-green-600 text-3xl' />
                 <input
                     onChange={(e) => {
-                        searchFood()
                         setTitle(e.target.value)
                     }}
                     value={title}
