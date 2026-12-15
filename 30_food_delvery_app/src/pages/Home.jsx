@@ -1,11 +1,13 @@
 import React, { useContext, useEffect, useState } from 'react'
+import { RxCross2 } from "react-icons/rx";
 import Navbar from '../components/Navbar'
 import category from '../category'
 import ItemCard from '../components/ItemCard'
 import { food_items } from '../food'
 import { foodDataContextObject } from '../context/FoodDataContext'
+import Card2 from '../components/Card2';
 const Home = () => {
-    const { title, searchFood, foods, displayFoodsCategory } = useContext(foodDataContextObject);
+    const { title, searchFood, foods, displayFoodsCategory, showCard, setShowCard } = useContext(foodDataContextObject);
     useEffect(() => {
         searchFood();
     }, [title])
@@ -39,6 +41,20 @@ const Home = () => {
                     :
                     <h1 className='text-green-600 text-5xl opacity-65 font-bold fixed top-1/2 left-1/2 -translate-1/2 '>No food found</h1>
                 }
+            </div>
+
+
+            {/* my orders */}
+            <div className={(showCard ? "translate-x-0" : "translate-x-full") + ' w-[40vw] bg-white h-screen transition-all duration-300 fixed top-0 py-8 px-4 right-0'}>
+                <header className='flex justify-between items-center mb-10'>
+                    <h1 className='text-green-600 font-bold text-xl'>Order items</h1>
+                    <RxCross2
+                        onClick={() => setShowCard(false)}
+                        className='text-2xl cursor-pointer text-black hover:text-gray-600 transition-all duration-300' />
+                </header>
+                <div>
+                    <Card2 />
+                </div>
             </div>
         </div>
     )

@@ -5,6 +5,7 @@ export const foodDataContextObject = createContext();
 const FoodDataContext = ({ children }) => {
     const [foods, setFoods] = useState(food_items)
     const [title, setTitle] = useState("")
+    const [showCard, setShowCard] = useState(false)
     const displayFoodsCategory = (category) => {
         if (category == "All") {
             setFoods(food_items);
@@ -22,7 +23,7 @@ const FoodDataContext = ({ children }) => {
 
     return (
         <div>
-            <foodDataContextObject.Provider value={{ title, foods, setTitle, setFoods, displayFoodsCategory, searchFood }} >
+            <foodDataContextObject.Provider value={{ title, foods, setTitle, setFoods, displayFoodsCategory, searchFood, showCard, setShowCard }} >
                 {children}
             </foodDataContextObject.Provider>
         </div >

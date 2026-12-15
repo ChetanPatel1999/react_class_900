@@ -4,7 +4,7 @@ import { FiShoppingBag } from "react-icons/fi";
 import { IoSearch } from "react-icons/io5";
 import { foodDataContextObject } from '../context/FoodDataContext';
 const Navbar = () => {
-    const { title, setTitle } = useContext(foodDataContextObject);
+    const { title, setTitle, showCard, setShowCard } = useContext(foodDataContextObject);
     return (
         <div className='w-full h-20 flex justify-between items-center px-8'>
             <div className='bg-white w-15 h-15 rounded-md flex shadow-md justify-center items-center'>
@@ -19,7 +19,9 @@ const Navbar = () => {
                     value={title}
                     className='w-full text-xl outline-none' type='text' placeholder='Search your dish..' />
             </div>
-            <div className='bg-white w-15 h-15 rounded-md flex shadow-md justify-center items-center'>
+            <div
+                onClick={() => setShowCard(true)}
+                className='bg-white w-15 h-15 cursor-pointer rounded-md flex shadow-md justify-center items-center'>
                 <FiShoppingBag className='text-green-600 text-3xl' />
             </div>
         </div>
