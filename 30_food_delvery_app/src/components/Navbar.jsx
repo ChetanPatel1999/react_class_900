@@ -6,7 +6,7 @@ import { foodDataContextObject } from '../context/FoodDataContext';
 const Navbar = () => {
     const { title, setTitle, showCard, setShowCard } = useContext(foodDataContextObject);
     return (
-        <div className='w-full h-20 flex justify-between items-center px-8'>
+        <div className='w-full fixed top-0 left-0 bg-slate-200 h-20 flex justify-between items-center px-8'>
             <div className='bg-white w-15 h-15 rounded-md flex shadow-md justify-center items-center'>
                 <MdFastfood className='text-green-600 text-3xl' />
             </div>
